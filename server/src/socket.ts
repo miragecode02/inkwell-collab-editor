@@ -1,5 +1,5 @@
 import { Server, Socket } from 'socket.io';
-import { RgaDocument, RgaOp } from '@collab/crdt';
+import { RgaDocument, RgaOp } from '../../packages/crdt/src/rga';
 import { verifyToken } from './auth';
 import { pool, loadDocumentOps, appendOperation, saveSnapshot, getDocument } from './db';
 import { joinPresence, leavePresence, updateCursor, listPresence, PresenceInfo } from './presence';

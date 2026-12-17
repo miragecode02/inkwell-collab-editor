@@ -1,7 +1,7 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
 import { Pool } from 'pg';
-import { RgaOp, RgaNode } from '@collab/crdt';
+import { RgaOp, RgaNode } from '../../packages/crdt/src/rga';
 
 const databaseUrl = process.env.DATABASE_URL || 'postgres://postgres:postgres@localhost:5433/collab_editor';
 
